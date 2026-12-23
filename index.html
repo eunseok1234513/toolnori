@@ -6,6 +6,11 @@
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="main.js"></script>
 <body>
 <header><div class="wrap bar"><a class="logo" href="./"><img src="mark.svg" width="37" height="37" alt="">ToolNori</a><nav><a href="#tools">도구 모음</a><a href="#guide">보안 가이드</a><button data-open="info">소개</button></nav></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 페이지 조회와 이용 시간을 측정해도 될까요? 거절해도 모든 도구를 사용할 수 있어요.</p>
+<button type="button" data-open="privacy">개인정보 안내</button>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
 <main class="wrap">
 <section class="hero"><div><h1>매일 쓰는 웹 도구,<br><em>한곳에</em> 모았어요.</h1><p>가입이나 설치 없이 필요한 순간에 바로 쓰세요.</p>
 <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" type="search" aria-label="도구 검색" placeholder="어떤 도구가 필요한가요?"><kbd>/</kbd></label></div>
@@ -24,7 +29,7 @@
 <a href="https://phishguard.toolnori.com/https.html"><em>02</em>HTTPS인데 왜 조심해야 할까?<span>↗</span></a>
 <a href="https://phishguard.toolnori.com/token.html"><em>03</em>공유하면 위험한 링크 구별하기<span>↗</span></a></section>
 </main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><button data-open="privacy">개인정보 처리 안내</button></div></footer>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><button id="tn-options" hidden>방문 통계 설정</button><button data-open="privacy">개인정보 처리 안내</button></div></footer>
 <dialog id="lines" aria-labelledby="lt"><h2 id="lt">중복 줄 정리</h2>
 <p>빈 줄은 빼고 대소문자는 구분해요.</p>
 <textarea autocomplete="off" spellcheck="false" id="raw" rows="4" aria-label="원본 목록" placeholder="한 줄에 한 항목씩 붙여 넣으세요."></textarea>
@@ -42,5 +47,6 @@
 <dialog id="count" aria-labelledby="ct"><h2 id="ct">글자 수 세기</h2><p>입력한 내용은 창을 닫으면 지워져요.</p><textarea autocomplete="off" spellcheck="false" id="words" rows="7" placeholder="글을 입력하거나 붙여 넣으세요." aria-label="글자 수를 셀 내용"></textarea><div id="stats" aria-live="polite"></div><p>단어는 공백 기준, 바이트는 UTF-8 기준이에요.</p><button class="action" id="clear">내용 지우기</button></dialog>
 <dialog id="pw" aria-labelledby="pt"><h2 id="pt">비밀번호 생성기</h2><p>이 기기에서만 생성되며 창을 닫으면 지워져요.</p><input autocomplete="off" spellcheck="false" readonly id="output" aria-label="생성된 비밀번호"><label>길이 <b id="num">20</b>자<input id="len" type="range" min="12" max="64" value="20"></label><div class="option">영문 대·소문자 기본 포함 <label><input id="digits" type="checkbox" checked> 숫자</label><label><input id="symbols" type="checkbox" checked> 특수문자</label></div><button class="action" id="again">다시 생성</button> <button class="action" id="copy">복사</button><p role="status" id="msg"></p></dialog>
 <dialog id="info" aria-labelledby="it"><h2 id="it">툴노리 소개</h2><p>ToolNori는 링크를 열기 전, 새 계정을 만들 때, 글을 제출하기 전에 필요한 도구를 모은 곳이에요.</p><p>링크 분석 외의 도구는 이 브라우저에서 처리해요. PhishGuard는 별도 사이트에서 열리며, 동의한 경우에만 외부 위협 목록을 조회해요. 점수가 낮아도 링크의 안전을 보장할 수 없어요.</p></dialog>
-<dialog id="privacy" aria-labelledby="pr"><h2 id="pr">개인정보 처리 안내</h2><p>이 홈페이지는 검색어, 입력한 글, 생성된 비밀번호를 서버에 보내거나 브라우저 저장소에 저장하지 않아요. 복사한 비밀번호는 기기의 클립보드에 남을 수 있어요.</p><p>광고나 방문 분석 스크립트를 사용하지 않아요. 사이트 제공과 보안을 위해 Cloudflare가 IP 주소 등 접속 정보를 처리할 수 있어요.</p><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 안내 ↗</a><br><a href="https://phishguard.toolnori.com/privacy.html">PhishGuard 개인정보처리방침 ↗</a></dialog>
-</body></html>
+<dialog id="privacy" aria-labelledby="pr"><h2 id="pr">개인정보 처리 안내</h2><p>이 홈페이지는 검색어, 입력한 글, 생성된 비밀번호를 서버에 보내거나 브라우저 저장소에 저장하지 않아요. 복사한 비밀번호는 기기의 클립보드에 남을 수 있어요.</p><p>광고는 사용하지 않아요. 방문 통계에 동의하면 Google Analytics 4로 페이지 조회와 이용 시간 등을 측정해요. 페이지 주소와 제목, 브라우저·기기 정보, 쿠키 식별자가 Google에 전송되며 통신 과정에서 IP 주소가 처리돼요. 도구 입력값이나 결과를 통계 이벤트로 보내지 않아요.</p>
+<p>통계 쿠키는 30일로 설정해요. 선택은 브라우저에 저장되며 직접 변경하거나 지울 때까지 유지돼요. 하단 ‘방문 통계 설정’에서 거절하면 이 주소의 통계 쿠키를 지우고 이후 수집을 중단해요. 이미 전송된 데이터는 삭제되지 않아요. toolnori.com, www.toolnori.com, PhishGuard에서 각각 선택해요. <a href="https://policies.google.com/technologies/partner-sites">Google의 데이터 처리 안내 ↗</a></p><p>사이트 제공과 보안을 위해 Cloudflare가 IP 주소 등 접속 정보를 처리할 수 있어요.</p><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 안내 ↗</a><br><a href="https://phishguard.toolnori.com/privacy.html">PhishGuard 개인정보처리방침 ↗</a></dialog>
+<script src="/tn-analytics.js" data-id="G-WDBPDCNV0Y" data-page="/"></script></body></html>

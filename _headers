@@ -8,4 +8,4 @@
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-origin
 /password*
-  Cache-Control: no-store
+  Cache-Control: no-store, no-transform

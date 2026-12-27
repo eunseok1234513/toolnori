@@ -1,0 +1,60 @@
+main.wrap{max-width:970px;padding:50px 0}
+.intro{display:flex;gap:15px;align-items:center;margin-bottom:12px}
+h1{font-size:clamp(25px,4vw,42px);line-height:1.2}
+.work{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:white;border:1px solid #d9d6cc;box-shadow:0 4px 0 #2928140a;border-radius:24px;overflow:hidden;margin:28px 0 14px}
+form,.preview{min-width:0;padding:clamp(20px,3.2vw,36px)}
+form,fieldset,.preview,#blank,#drop{display:flex;flex-direction:column;gap:16px}
+fieldset{padding:0;margin:0;border:0;min-width:0}
+fieldset:disabled{opacity:.6}
+label{font-weight:600;font-size:15px}
+select,input[type=number],input[type=text],textarea{width:100%;font:inherit;font-weight:400;font-size:16px;min-width:0;border:1px solid #c7c5be;padding:10px;border-radius:10px;background:#fff;margin:6px 0 0}
+input[type=range]{display:block;width:100%;margin:10px 0}
+input[type=checkbox]{width:17px;height:17px;vertical-align:middle}
+.pair,.scores{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#level{float:right;color:#b13313}
+.preview{background:#f1f0e9;text-align:center;justify-content:center;align-items:center}
+#picture{width:100%;min-height:220px;display:grid;place-items:center;border-radius:14px;overflow:hidden}
+#picture:has(img:not([hidden])){background:repeating-conic-gradient(#eee 0 25%,white 0 50%) 0 / 18px 18px}
+#photo,canvas{max-width:100%;max-height:350px;object-fit:contain}
+canvas{width:min(100%,300px);image-rendering:pixelated}
+#blank,#drop{align-items:center;gap:8px;color:#625f58;font-size:14px}
+#blank i{width:76px;height:76px;border-radius:24px;color:var(--ink)}
+#blank i svg{width:44px;height:44px}
+#drop,#add{border:1.5px dashed #a19c90;border-radius:15px;padding:18px;background:#fbfaf6}
+#drop svg{color:#bb3816;width:26px;height:26px}
+#drop b{color:var(--ink);font-size:17px}
+#drop:hover,#add:hover,#drop.over{border-color:#cf401b;background:#fff1e7}
+.action{font-weight:700;padding:13px 22px;display:block}
+.action:hover,#save{background:#bd3615}
+#save:hover{background:#92280e}
+#status{white-space:pre-line;overflow-wrap:anywhere;color:var(--ink);font-weight:600}
+#status:empty{display:none}
+small,.privacy{font-size:14px;color:#65635e;overflow-wrap:anywhere}
+small{margin-top:-9px}
+.help,.related{border-top:1px solid var(--line);margin-top:32px;padding-top:28px}
+h2{font-size:21px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;margin:17px 0 6px}
+.related a{display:inline-block;margin:4px 8px 4px 0;border:1px solid var(--line);border-radius:30px;background:white;padding:8px 15px;font-size:14px}
+.related a:hover{border-color:var(--ink)}
+.gpa{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.gpa .row select{display:inline-block;width:95px;margin:0 0 0 10px}
+.course{display:grid;grid-template-columns:minmax(80px,1fr) 76px 86px 44px 28px;align-items:end;gap:9px;padding:9px 0;border-bottom:1px solid var(--line)}
+.course label{font-size:13px;min-width:0}
+.course input,.course select{padding:9px 6px}
+.course .major{text-align:center}
+.major input{display:block;margin:17px auto 12px}
+.course button{font-size:23px;min-height:44px}
+.scores{width:100%;gap:10px}
+.scores div{padding:17px 2px;background:white;border-radius:14px;font-size:14px}
+.scores b{display:block;font-size:clamp(24px,3vw,34px);font-variant-numeric:tabular-nums}
+.scores div:first-child{background:#22221f;color:white}
+.gpa .preview{justify-content:start}
+.gpa #status{font-size:14px;font-weight:400}
+@media(max-width:850px){.gpa{grid-template-columns:1fr}.gpa .preview{grid-row:1}.scores{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:700px){main.wrap{padding:28px 0}.work{grid-template-columns:1fr;margin-top:20px}.intro{gap:10px}#picture{min-height:125px}.preview:has(#blank:not([hidden])) #picture{display:none}.preview:has(#blank:not([hidden])):has(#status:empty){display:none}.scores{gap:5px}.scores div{font-size:12px;padding:9px 1px}.scores b{font-size:21px}.gpa .preview{padding:12px;gap:10px}}
+@media(max-width:530px){.course{grid-template-columns:1fr 1fr 48px 32px}.course label:first-child{grid-column:1/4}.course button{grid-row:1;grid-column:4}.course .major{grid-column:3/5}.course{padding:14px 0}.gpa form{gap:10px}}
+@media(max-width:850px) and (min-height:540px){
+ .gpa{overflow:clip}
+ .gpa .preview{position:sticky;top:0;z-index:1;border-bottom:1px solid var(--line)}
+ .gpa .course input,.gpa .course select{scroll-margin-top:160px}
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이미지 크기 조절 | ToolNori 툴노리</title>
+<meta name="description" content="원본 비율을 유지하거나 원하는 가로와 세로를 직접 입력하세요. 파일과 입력값을 서버로 전송하지 않아요.">
+<link rel="canonical" href="https://toolnori.com/image-resize">
+<meta property="og:title" content="이미지 크기 조절 · ToolNori"><meta property="og:description" content="원본 비율을 유지하거나 원하는 가로와 세로를 직접 입력하세요."><meta property="og:url" content="https://toolnori.com/image-resize">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=120"><link rel="stylesheet" href="/tools/tool.css">
+<script defer src="/tools/image.js"></script>
+</head><body data-tool="image-resize">
+<header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<main class="wrap"><div class="intro"><i class="tile t2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h24v24H4zM11 21 21 11m-8 0h8v8"/></svg></i><h1>이미지 크기 조절</h1></div><p>원본 비율을 유지하거나 원하는 가로와 세로를 직접 입력하세요.</p>
+<noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
+<div class="work image"><form autocomplete="off"><button type="button" id="drop"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 22v5h22v-5M16 21V4m-7 7 7-7 7 7"/></svg><b>이미지 선택</b>또는 파일 한 장을 끌어 놓으세요</button>
+<input hidden type="file" id="file" accept="image/png,image/jpeg,image/webp">
+<small id="source">JPG · PNG · WebP / 최대 30MB, 2,400만 픽셀</small>
+<fieldset disabled id="settings"><div class="pair"><label>가로 (px)<input type="number" min="1" max="8192" id="w" required></label><label>세로 (px)<input type="number" min="1" max="8192" id="h" required></label></div><label><input type="checkbox" id="lock" checked> 원본 비율 유지</label><label>저장 형식<select id="format"><option value="jpeg">JPG</option><option value="webp">WebP</option><option value="png">PNG</option></select></label>
+<label id="qualityBox">화질 <b id="level">82%</b><input type="range" min="5" max="100" value="82" id="quality"></label>
+<button class="action">크기 조절하기</button></fieldset></form><section class="preview" aria-label="결과"><div id="picture"><img id="photo" hidden alt="선택한 이미지 미리보기"><div id="blank"><i class="tile t2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h24v24H4zM11 21 21 11m-8 0h8v8"/></svg></i>이미지 미리보기</div></div><p id="status" role="status"></p><a id="save" class="action" hidden download>다운로드 ↓</a></section></div>
+<p class="privacy">이미지를 서버에 올리지 않고 이 기기에서 처리해요. 움직이는 이미지는 한 장으로 저장돼요. 촬영 정보와 일부 색상 정보는 유지되지 않을 수 있어요. JPG의 투명 영역은 흰색으로 채워져요.</p>
+<section class="help"><h2>사용 예시</h2><p>가로 2400px, 세로 1600px 사진의 가로를 1200px로 입력하면 비율 유지 시 세로는 800px가 돼요.</p><details open><summary>크기를 키우면 더 선명해지나요?</summary><p>픽셀 수가 늘어도 원본에 없는 세부 정보가 복원되지는 않아요. 비율 유지를 끄면 이미지가 늘어나거나 눌릴 수 있어요.</p></details></section>
+<section class="related"><h2>다른 도구</h2><a href="/image-compress">이미지 용량 줄이기 ↗</a><a href="/image-convert">이미지 형식 변환 ↗</a><a href="/qr-generator">QR코드 생성기 ↗</a><a href="/gpa-calculator">학점 계산기 ↗</a></section></main>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/#tools">모든 도구 보기 →</a></div></footer></body></html>

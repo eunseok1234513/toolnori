@@ -34,8 +34,8 @@ h2{font-size:27px;letter-spacing:-.055em}
 .card:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:0 4px 0 var(--ink)}
 i{display:grid;place-items:center;width:54px;height:54px;background:#d8f3e7;border-radius:16px;font:bold 28px Georgia;letter-spacing:-2px}
 i svg{width:32px}
-.card:nth-child(2) i{background:#e3e3ff}
-.card:nth-child(3) i{background:#ffebbc}
+.card:nth-child(5) i{background:#e3e3ff}
+.card:nth-child(6) i{background:#ffebbc}
 .card strong{font-size:23px;margin:17px 0 5px}
 .card span{font-size:15px;flex:1}
 .card b{margin-top:21px;font-size:14px}
@@ -78,9 +78,9 @@ h2{font-size:22px}.row{margin-bottom:14px}
 dialog{padding:23px}.close{top:17px}
 }
 @media(max-width:370px){nav{gap:8px;font-size:12px}.filters button{padding:5px 9px}.logo{font-size:19px}}
-.card:nth-child(4) i{background:#ffdcd2}
-.card:nth-child(5) i{background:#d4ebff}
-.card:nth-child(6) i{background:#f5dcf3}
+.card:nth-child(7) i{background:#ffdcd2}
+.card:nth-child(8) i{background:#d4ebff}
+.card:nth-child(9) i{background:#f5dcf3}
 select,input[type=date],input[type=number]{display:block;background:#fff;color:inherit;font:inherit;min-width:0;width:100%;margin:5px 0 17px;padding:11px;border:1px solid #bbb;border-radius:10px}
 output{display:block;background:#faf5eb;border-radius:12px;padding:17px;font-size:18px;font-weight:bold;overflow-wrap:anywhere}
 dialog{max-height:90dvh}
@@ -106,3 +106,7 @@ footer strong{margin-right:auto}
 .generator #copy{background:#b93010}
 .generator #msg{min-height:2em;margin-top:10px;color:var(--ink)}
 .generator .note{border-top:1px solid var(--line);padding-top:16px;font-size:14px}
+
+.filters{flex-wrap:wrap}
+i.t0{background:#ffddc9}i.t1{background:#dcf1fc}i.t2{background:#daefd4}i.t3{background:#ffedb6}i.t4{background:#e7dffe}
+@media(max-width:820px){#tools .row{align-items:start;flex-direction:column;gap:12px}}

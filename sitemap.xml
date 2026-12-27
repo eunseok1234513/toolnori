@@ -2,4 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://toolnori.com/</loc></url>
   <url><loc>https://toolnori.com/password</loc></url>
+  <url><loc>https://toolnori.com/image-compress</loc></url>
+  <url><loc>https://toolnori.com/image-convert</loc></url>
+  <url><loc>https://toolnori.com/image-resize</loc></url>
+  <url><loc>https://toolnori.com/qr-generator</loc></url>
+  <url><loc>https://toolnori.com/gpa-calculator</loc></url>
 </urlset>

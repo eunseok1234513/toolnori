@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR코드 생성기 | ToolNori 툴노리</title>
+<meta name="description" content="웹 주소나 한글 문장을 입력하고 인쇄용 PNG 파일로 저장하세요. 파일과 입력값을 서버로 전송하지 않아요.">
+<link rel="canonical" href="https://toolnori.com/qr-generator">
+<meta property="og:title" content="QR코드 생성기 · ToolNori"><meta property="og:description" content="웹 주소나 한글 문장을 입력하고 인쇄용 PNG 파일로 저장하세요."><meta property="og:url" content="https://toolnori.com/qr-generator">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=120"><link rel="stylesheet" href="/tools/tool.css">
+<script defer src="/tools/qr-lib.js"></script><script defer src="/tools/qr.js"></script>
+</head><body data-tool="qr-generator">
+<header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<main class="wrap"><div class="intro"><i class="tile t3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h9v9H4zM19 4h9v9h-9zM4 19h9v9H4zM19 19h4v4h5v5M19 27h1M28 19v1"/></svg></i><h1>QR코드 생성기</h1></div><p>웹 주소나 한글 문장을 입력하고 인쇄용 PNG 파일로 저장하세요.</p>
+<noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
+<div class="work qr"><form autocomplete="off"><label>웹 주소 또는 텍스트<textarea id="data" rows="5" placeholder="https://toolnori.com/" maxlength="1800" required></textarea></label>
+<small id="bytes">0 / 1,800바이트</small><label>PNG 크기<select id="pixels"><option>512</option><option selected>1024</option><option>2048</option></select></label>
+<button class="action">QR코드 만들기</button></form><section class="preview" aria-label="결과"><div id="picture"><canvas hidden></canvas><div id="blank"><i class="tile t3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h9v9H4zM19 4h9v9h-9zM4 19h9v9H4zM19 19h4v4h5v5M19 27h1M28 19v1"/></svg></i>QR코드 미리보기</div></div><p id="status" role="status"></p><a id="save" class="action" hidden download>다운로드 ↓</a></section></div>
+<p class="privacy">입력값은 이 브라우저에서만 처리해요. </p>
+<section class="help"><h2>사용 예시</h2><p>동아리 안내문에 넣을 신청 링크라면 https://로 시작하는 주소를 붙여 넣으세요. 저장한 뒤 휴대폰으로 목적지가 맞는지 확인하세요.</p><details open><summary>QR코드는 언제까지 쓸 수 있나요?</summary><p>입력한 내용을 그대로 담는 방식이라 코드 자체에 만료일은 없어요. 연결된 페이지가 사라지면 열리지 않아요. 흰 여백을 자르지 말고 비밀번호 같은 민감한 정보는 넣지 마세요.</p></details></section>
+<section class="related"><h2>다른 도구</h2><a href="/image-compress">이미지 용량 줄이기 ↗</a><a href="/image-convert">이미지 형식 변환 ↗</a><a href="/image-resize">이미지 크기 조절 ↗</a><a href="/gpa-calculator">학점 계산기 ↗</a></section></main>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/#tools">모든 도구 보기 →</a></div></footer></body></html>

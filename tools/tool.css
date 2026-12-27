@@ -58,3 +58,23 @@ summary{font-weight:700;cursor:pointer;margin:17px 0 6px}
  .gpa .preview{position:sticky;top:0;z-index:1;border-bottom:1px solid var(--line)}
  .gpa .course input,.gpa .course select{scroll-margin-top:160px}
 }
+.basic #stats{width:100%;gap:12px}
+.basic #stats span{min-width:0;overflow-wrap:anywhere;background:white;border-radius:15px;padding:18px 5px}
+.basic #stats b{font-size:clamp(20px,3vw,30px);line-height:1.5}
+.basic output{font-weight:bold;font-size:clamp(18px,2.2vw,24px);background:white;max-width:100%}
+.basic #unique{background:white;text-align:left}
+.basic #copyLines{width:100%}
+.basic #copyLines:disabled,.pdf button:disabled{opacity:.48;cursor:default}
+.pdf .preview i{height:78px;width:78px;border-radius:22px}
+.pdf .preview svg{height:44px;width:44px}
+#queue:empty{display:none}
+#queue>div{display:flex;align-items:center;gap:5px;border-bottom:1px solid var(--line);padding:10px 0}
+#queue span{min-width:0;flex:1;font-size:14px;overflow-wrap:anywhere}
+#queue small{display:block;font-size:13px;margin:2px 0 0}
+#queue button{padding:5px;min-width:32px;border-radius:9px;border:1px solid var(--line);font-size:18px}
+#queue button:enabled:hover{background:#fff1e7}
+#clear{font-size:14px;text-decoration:underline}
+.pdf progress{width:100%;accent-color:var(--orange)}
+.pdf #status{font-size:17px;max-width:100%}
+.pdf #status.error{color:#a83116}
+@media(max-width:700px){.pdf .preview i{display:none}.pdf .preview{padding:18px}.pdf #status{font-size:15px}}

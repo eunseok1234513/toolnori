@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; font-src 'self' blob: data:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF 이미지 변환 | ToolNori 툴노리</title>
+<meta name="description" content="PDF 페이지를 JPG 또는 PNG로 저장해요. 여러 장은 ZIP으로 묶어요. 브라우저에서 무료로 사용할 수 있어요.">
+<link rel="canonical" href="https://toolnori.com/pdf-to-image">
+<meta property="og:title" content="PDF 이미지 변환 · ToolNori"><meta property="og:description" content="PDF 페이지를 JPG 또는 PNG로 저장해요. 여러 장은 ZIP으로 묶어요."><meta property="og:url" content="https://toolnori.com/pdf-to-image">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
+<script type="module" src="/tools/pdf.js"></script>
+</head><body data-tool="pdf-to-image">
+<header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<main class="wrap"><div class="intro"><i class="tile doc2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h24v22H4zM4 23l8-9 5 5 4-5 7 8M21 10h1"/></svg></i><h1>PDF 이미지 변환</h1></div><p>PDF 페이지를 JPG 또는 PNG로 저장해요. 여러 장은 ZIP으로 묶어요.</p>
+<noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
+<div class="work pdf"><form autocomplete="off"><fieldset id="inputs"><button type="button" id="drop"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21v6h22v-6M16 21V4m-7 7 7-7 7 7"/></svg><b>PDF 선택</b>또는 여기에 끌어 놓으세요</button>
+<input id="files" hidden type="file" accept="application/pdf" ><small>PDF 1개 · 50MB, 선택한 쪽 최대 30쪽</small>
+<div id="queue"></div><label>페이지 범위<input id="range" type="text" placeholder="전체 또는 예) 1, 3-5" maxlength="1000"></label><small>비워 두면 전체 페이지를 선택해요.</small><div class="pair"><label>형식<select id="format"><option value="jpg">JPG</option><option value="png">PNG</option></select></label><label>해상도<select id="scale"><option value="1">기본 (1배)</option><option value="2" selected>선명하게 (2배)</option></select></label></div><button class="action" id="run" disabled>이미지로 변환하기</button></fieldset>
+<button type="button" id="clear" hidden>목록 비우기</button></form><section class="preview" aria-label="결과"><i class="tile doc2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h24v22H4zM4 23l8-9 5 5 4-5 7 8M21 10h1"/></svg></i><p id="status" role="status">변환할 PDF를 선택하세요.</p><progress hidden aria-label="작업 진행률"></progress><a hidden id="save" class="action" download>다운로드 ↓</a></section></div>
+<p class="privacy">파일은 서버로 전송하지 않아요. 암호가 걸린 PDF는 지원하지 않아요. 중요한 문서는 원본을 보관하세요.</p>
+<section class="help"><h2>사용 예시</h2><p>과제 미리보기 한 장은 페이지에 1을 입력하고 JPG를 선택하세요. 여러 쪽의 도표는 PNG와 2배 해상도로 저장하면 작은 글자를 읽기 편해요.</p><details open><summary>문서 속 사진만 꺼낼 수 있나요?</summary><p>한 페이지 전체를 한 장의 이미지로 만들어요. 특수 글꼴이나 일부 스캔 형식은 표시가 달라질 수 있어요. 결과를 확인한 뒤 사용하세요.</p></details></section>
+<section class="related"><h2>다른 도구</h2><a href="/pdf-merge">PDF 합치기 ↗</a><a href="/pdf-split">PDF 분할 ↗</a><a href="/image-to-pdf">이미지 PDF 변환 ↗</a></section></main>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/#tools">모든 도구 보기 →</a></div></footer></body></html>

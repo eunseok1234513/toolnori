@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>중복 줄 정리 | ToolNori 툴노리</title>
+<meta name="description" content="한 줄에 한 항목씩 붙여 넣으면 처음 나온 순서대로 중복을 제거해요. 브라우저에서 무료로 사용할 수 있어요.">
+<link rel="canonical" href="https://toolnori.com/remove-duplicate-lines">
+<meta property="og:title" content="중복 줄 정리 · ToolNori"><meta property="og:description" content="한 줄에 한 항목씩 붙여 넣으면 처음 나온 순서대로 중복을 제거해요."><meta property="og:url" content="https://toolnori.com/remove-duplicate-lines">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
+<script defer src="/tools/basic.js"></script>
+</head><body data-tool="lines">
+<header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<main class="wrap"><div class="intro"><i class="tile basic5"><svg viewBox="0 0 32 32"><path d="M4 7h23M4 15h12M4 23h10M19 22l3 3 7-9"/></svg></i><h1>중복 줄 정리</h1></div><p>한 줄에 한 항목씩 붙여 넣으면 처음 나온 순서대로 중복을 제거해요.</p>
+<noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
+<div class="work basic"><form autocomplete="off"><textarea autocomplete="off" spellcheck="false" id="raw" rows="8" aria-label="원본 목록" placeholder="한 줄에 한 항목씩 붙여 넣으세요."></textarea><label><input type="checkbox" checked id="trim"> 앞뒤 공백 제거</label><button type="button" class="action" id="wipe">지우기</button></form><section class="preview" aria-label="결과"><textarea autocomplete="off" spellcheck="false" id="unique" rows="8" readonly aria-label="정리된 목록" placeholder="정리된 목록이 여기에 표시돼요."></textarea><button type="button" class="action" id="copyLines">결과 복사</button><p role="status" id="summary"></p></section></div>
+<p class="privacy">입력값은 이 브라우저에서만 처리해요. 복사한 결과는 클립보드에 남을 수 있어요.</p>
+<section class="help"><h2>사용 예시</h2><p>사과, 배, 사과를 각각 다른 줄에 입력하면 사과와 배 두 줄만 남아요. 결과 복사로 다른 문서에 붙여 넣으세요.</p><details open><summary>띄어쓰기와 영문 대소문자는 어떻게 처리하나요?</summary><p>빈 줄은 빼고 대소문자는 구분해요. 앞뒤 공백 제거를 끄면 줄 양 끝의 공백까지 같아야 중복으로 봐요.</p></details></section>
+<section class="related"><h2>다른 도구</h2><a href="/character-count">글자 수 세기 ↗</a><a href="/date-calculator">날짜 계산기 ↗</a><a href="/percent-calculator">퍼센트 계산기 ↗</a></section></main>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/#tools">모든 도구 보기 →</a></div></footer></body></html>

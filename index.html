@@ -1,11 +1,12 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="worker-src 'none'">
 <meta name="naver-site-verification" content="f8df841100f00666f9dcd59ec99306c84e1b3b2d" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ToolNori · 툴노리 | 일상에 필요한 웹 도구</title>
-<meta name="description" content="이미지 압축·변환·크기 조절, QR코드 생성, 학점 계산, 피싱 링크 분석 등 11가지 도구를 회원가입 없이 사용하세요.">
+<meta name="description" content="PDF 합치기·분할, 이미지 압축·변환, QR코드 생성, 학점 계산, 피싱 링크 분석 등 15가지 도구를 회원가입 없이 사용하세요.">
 <link rel="canonical" href="https://toolnori.com/">
-<meta property="og:title" content="ToolNori · 툴노리"><meta property="og:description" content="이미지 압축부터 학점 계산까지, 가입 없이 쓰는 웹 도구 11가지."><meta property="og:url" content="https://toolnori.com/">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=120"><script defer src="main.js?v=120"></script>
+<meta property="og:title" content="ToolNori · 툴노리"><meta property="og:description" content="이미지 압축부터 학점 계산까지, 가입 없이 쓰는 웹 도구 15가지."><meta property="og:url" content="https://toolnori.com/">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=130"><script defer src="main.js?v=130"></script>
 </head><body>
 <header><div class="wrap bar"><a class="logo" href="./"><img src="mark.svg" width="37" height="37" alt="">ToolNori</a><nav><a href="#tools">도구 모음</a><a href="#guide">보안 가이드</a><button data-open="info">소개</button></nav></div></header>
 <aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
@@ -17,20 +18,24 @@
 <section class="hero"><div><h1>매일 쓰는 웹 도구,<br><em>한곳에</em> 모았어요.</h1><p>가입이나 설치 없이 필요한 순간에 바로 쓰세요.</p>
 <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" type="search" aria-label="도구 검색" placeholder="어떤 도구가 필요한가요?"><kbd>/</kbd></label></div>
 <img src="box.svg" width="520" height="350" alt=""></section>
-<section id="tools"><div class="row"><h2>도구 모음</h2><div class="filters"><button aria-pressed="true">전체</button><button aria-pressed="false">보안</button><button aria-pressed="false">텍스트</button><button aria-pressed="false">계산</button><button aria-pressed="false">이미지</button><button aria-pressed="false">생활</button></div></div>
+<section id="tools"><div class="row"><h2>도구 모음</h2><div class="filters"><button aria-pressed="true">전체</button><button aria-pressed="false">보안</button><button aria-pressed="false">텍스트</button><button aria-pressed="false">계산</button><button aria-pressed="false">이미지</button><button aria-pressed="false">PDF</button><button aria-pressed="false">생활</button></div></div>
 <div class="grid">
 <a class="card" data-tag="이미지 압축 사진 파일 jpg png webp kb" href="/image-compress"><i class="tile t0"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4l9 9m0-8v8H5M28 28l-9-9m0 8v-8h8M6 25l5-5m10-9 5-5"/></svg></i><strong>이미지 용량 줄이기</strong><span>사진을 원하는 용량에 맞춰 압축하고 절감률을 확인해요.</span><b>이미지 압축하기　→</b></a>
 <a class="card" data-tag="이미지 포맷 변환 확장자 사진 jpg jpeg png webp" href="/image-convert"><i class="tile t1"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10h25l-6-6M29 22H4l6 6"/></svg></i><strong>이미지 형식 변환기</strong><span>JPG, PNG, WebP 사이에서 파일 형식을 바꿔요.</span><b>이미지 변환하기　→</b></a>
 <a class="card" data-tag="이미지 사진 해상도 리사이즈 픽셀 jpg png webp" href="/image-resize"><i class="tile t2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h24v24H4zM11 21 21 11m-8 0h8v8"/></svg></i><strong>이미지 크기 조절</strong><span>가로와 세로를 픽셀 단위로 조절하고 비율을 유지해요.</span><b>크기 조절하기　→</b></a>
 <a class="card" data-tag="보안 피싱 링크 URL 검사 위험 스미싱 피시가드" href="https://phishguard.toolnori.com/"><i><svg viewBox="0 0 32 32"><path d="M16 3L5 7v8q0 9 11 14 11-5 11-14V7zM11 15l4 4 7-8"/></svg></i><strong>PhishGuard</strong><span>의심스러운 링크의 구조를 분석하고<br>원하면 Google 위협 목록과 대조해요.</span><b>URL 분석하기　↗</b></a>
 <a class="card" data-tag="보안 암호 password 랜덤 비번" href="/password"><i><svg viewBox="0 0 32 32"><rect x="5" y="13" width="22" height="16" rx="4"/><path d="M10 13V9a6 6 0 0 1 12 0v4M16 20v3"/></svg></i><strong>비밀번호 생성기</strong><span>길이와 문자 조합을 선택하고<br>무작위 비밀번호를 만들어요.</span><b>비밀번호 만들기　→</b></a>
-<button class="card" data-tag="텍스트 단어 문장 자소서 바이트 글자수 한글 공백" data-open="count"><i>Aa</i><strong>글자 수 세기</strong><span>공백 포함·제외 글자 수와 단어 수,<br>바이트를 한 번에 확인해요.</span><b>글자 수 확인하기　→</b></button>
-<button class="card" data-tag="텍스트 정렬 줄바꿈 목록 중복 제거" data-open="lines"><i><svg viewBox="0 0 32 32"><path d="M4 7h23M4 15h12M4 23h10M19 22l3 3 7-9"/></svg></i><strong>중복 줄 정리</strong><span>목록에서 같은 줄을 한 번만 남기고<br>처음 나온 순서를 유지해요.</span><b>목록 정리하기　→</b></button>
-<button class="card" data-tag="계산 달력 디데이 D-Day 기간 일수" data-open="dates"><i><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="4"/><path d="M10 3v6M22 3v6M4 13h24M11 20h4"/></svg></i><strong>날짜 계산기</strong><span>시험이나 여행까지 남은 날과<br>두 날짜 사이의 일수를 확인해요.</span><b>날짜 계산하기　→</b></button>
-<button class="card" data-tag="계산 비율 할인율 백분율 %" data-open="percent"><i><svg viewBox="0 0 32 32"><path d="M7 26L25 6"/><circle cx="9" cy="9" r="4"/><circle cx="23" cy="23" r="4"/></svg></i><strong>퍼센트 계산기</strong><span>할인 금액과 할인 후 가격을 구하고<br>전체에서 차지하는 비율도 계산해요.</span><b>비율 계산하기　→</b></button>
+<a class="card" data-tag="텍스트 단어 문장 자소서 바이트 글자수 한글 공백" href="/character-count"><i>Aa</i><strong>글자 수 세기</strong><span>공백 포함·제외 글자 수와 단어 수,<br>바이트를 한 번에 확인해요.</span><b>글자 수 확인하기　→</b></a>
+<a class="card" data-tag="텍스트 정렬 줄바꿈 목록 중복 제거" href="/remove-duplicate-lines"><i><svg viewBox="0 0 32 32"><path d="M4 7h23M4 15h12M4 23h10M19 22l3 3 7-9"/></svg></i><strong>중복 줄 정리</strong><span>목록에서 같은 줄을 한 번만 남기고<br>처음 나온 순서를 유지해요.</span><b>목록 정리하기　→</b></a>
+<a class="card" data-tag="계산 달력 디데이 D-Day 기간 일수" href="/date-calculator"><i><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="4"/><path d="M10 3v6M22 3v6M4 13h24M11 20h4"/></svg></i><strong>날짜 계산기</strong><span>시험이나 여행까지 남은 날과<br>두 날짜 사이의 일수를 확인해요.</span><b>날짜 계산하기　→</b></a>
+<a class="card" data-tag="계산 비율 할인율 백분율 %" href="/percent-calculator"><i><svg viewBox="0 0 32 32"><path d="M7 26L25 6"/><circle cx="9" cy="9" r="4"/><circle cx="23" cy="23" r="4"/></svg></i><strong>퍼센트 계산기</strong><span>할인 금액과 할인 후 가격을 구하고<br>전체에서 차지하는 비율도 계산해요.</span><b>비율 계산하기　→</b></a>
 
 <a class="card" data-tag="생활 큐알 큐알코드 URL 링크 주소 QR code" href="/qr-generator"><i class="tile t3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h9v9H4zM19 4h9v9h-9zM4 19h9v9H4zM19 19h4v4h5v5M19 27h1M28 19v1"/></svg></i><strong>QR코드 생성기</strong><span>링크나 문장을 QR코드로 만들어 PNG로 저장해요.</span><b>QR코드 만들기　→</b></a>
 <a class="card" data-tag="계산 대학 학점 평점 성적 GPA 전공 4.5 4.3" href="/gpa-calculator"><i class="tile t4"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7zM7 15v8q9 7 18 0v-8M30 12v10"/></svg></i><strong>학점 계산기</strong><span>4.5·4.3 만점 기준 전체와 전공 평점을 따로 계산해요.</span><b>학점 계산하기　→</b></a>
+<a class="card" data-tag="PDF 병합 합치기 문서 순서" href="/pdf-merge"><i class="tile doc0"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4h8v9H5zM19 4h8v9h-8zM9 16v3h14v-3M16 19v9m-4-4 4 4 4-4"/></svg></i><strong>PDF 합치기</strong><span>여러 PDF의 순서를 바꾸고 하나의 파일로 합쳐요.</span><b>PDF 합치기　→</b></a>
+<a class="card" data-tag="PDF 나누기 페이지 추출 자르기 분리 ZIP" href="/pdf-split"><i class="tile doc1"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h20v26H6zM3 16h5m4 0h3m4 0h3m4 0h3M11 9h10M11 23h10"/></svg></i><strong>PDF 분할</strong><span>필요한 쪽만 추출하거나 페이지별 PDF를 ZIP으로 받아요.</span><b>페이지 추출하기　→</b></a>
+<a class="card" data-tag="PDF JPG PNG 사진 변환 저장 추출" href="/pdf-to-image"><i class="tile doc2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h24v22H4zM4 23l8-9 5 5 4-5 7 8M21 10h1"/></svg></i><strong>PDF 이미지 변환</strong><span>PDF 페이지를 JPG 또는 PNG로 저장해요. 여러 장은 ZIP으로 묶어요.</span><b>이미지로 변환하기　→</b></a>
+<a class="card" data-tag="PDF JPG PNG WebP 사진 이미지 묶기 합치기" href="/image-to-pdf"><i class="tile doc3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h13l6 6v20H7zM19 4v7h7M10 23l5-6 3 3 3-3 3 4"/></svg></i><strong>이미지 PDF 변환</strong><span>사진을 원하는 순서로 정렬하고 한 장씩 PDF 페이지로 만들어요.</span><b>PDF 만들기　→</b></a>
 </div><div hidden id="empty" role="status">일치하는 도구가 없어요. <button id="reset">전체 보기</button></div></section>
 <section id="guide"><div class="row"><h2>보안 가이드</h2><a href="https://phishguard.toolnori.com/guide.html">전체 보기 ↗</a></div>
 <a href="https://phishguard.toolnori.com/domain.html"><em>01</em>주소에서 진짜 도메인 찾기<span>↗</span></a>
@@ -38,22 +43,11 @@
 <a href="https://phishguard.toolnori.com/token.html"><em>03</em>공유하면 위험한 링크 구별하기<span>↗</span></a></section>
 </main>
 <footer><div class="wrap bar"><strong>© ToolNori</strong><button id="tn-options" hidden>방문 통계 설정</button><button data-open="privacy">개인정보 처리 안내</button></div></footer>
-<dialog id="lines" aria-labelledby="lt"><h2 id="lt">중복 줄 정리</h2>
-<p>빈 줄은 빼고 대소문자는 구분해요.</p>
-<textarea autocomplete="off" spellcheck="false" id="raw" rows="4" aria-label="원본 목록" placeholder="한 줄에 한 항목씩 붙여 넣으세요."></textarea>
-<label><input type="checkbox" checked id="trim"> 앞뒤 공백 제거</label>
-<textarea autocomplete="off" spellcheck="false" id="unique" rows="4" readonly aria-label="정리된 목록" placeholder="정리된 목록이 여기에 표시돼요."></textarea>
-<button class="action" id="copyLines">결과 복사</button> <button class="action" id="wipe">지우기</button><p role="status" id="summary"></p></dialog>
-<dialog id="dates" aria-labelledby="dt"><h2 id="dt">날짜 계산기</h2><p>시작일을 오늘로 두면 디데이를 알 수 있어요.</p>
-<label>시작일<input type="date" id="start"></label><label>목표일<input type="date" id="end"></label>
-<output id="days"></output><p>시작일을 제외한 날짜 차이예요.</p><button class="action" id="today">시작일을 오늘로</button></dialog>
-<dialog id="percent" aria-labelledby="pc"><h2 id="pc">퍼센트 계산기</h2><p>계산 방식을 고르고 숫자를 입력하세요.</p>
-<select id="mode" aria-label="계산 방식"><option>할인 금액과 최종 가격</option><option>전체 중 일부의 비율</option></select>
-<label><span id="first">원래 가격 (원)</span><input type="number" step="any" min="0" id="base" placeholder="예) 50000"></label>
-<label><span id="second">할인율 (%)</span><input type="number" step="any" min="0" id="rate" placeholder="예) 20"></label>
-<output id="result"></output><p>소수점 아래 두 자리까지 표시해요.</p></dialog>
-<dialog id="count" aria-labelledby="ct"><h2 id="ct">글자 수 세기</h2><p>입력한 내용은 창을 닫으면 지워져요.</p><textarea autocomplete="off" spellcheck="false" id="words" rows="7" placeholder="글을 입력하거나 붙여 넣으세요." aria-label="글자 수를 셀 내용"></textarea><div id="stats" aria-live="polite"></div><p>단어는 공백 기준, 바이트는 UTF-8 기준이에요.</p><button class="action" id="clear">내용 지우기</button></dialog>
+
+
+
+
 <dialog id="info" aria-labelledby="it"><h2 id="it">툴노리 소개</h2><p>ToolNori는 링크를 열기 전, 새 계정을 만들 때, 글을 제출하기 전에 필요한 도구를 모은 곳이에요.</p><p>링크 분석 외의 도구는 이 브라우저에서 처리해요. PhishGuard는 별도 사이트에서 열리며, 동의한 경우에만 외부 위협 목록을 조회해요. 점수가 낮아도 링크의 안전을 보장할 수 없어요.</p></dialog>
-<dialog id="privacy" aria-labelledby="pr"><h2 id="pr">개인정보 처리 안내</h2><p>이 홈페이지는 검색어, 입력한 글, 생성된 비밀번호를 서버에 보내거나 브라우저 저장소에 저장하지 않아요. 이미지, QR코드, 학점과 비밀번호는 기기에서 처리해요. 이 도구들은 방문 통계 스크립트가 없는 별도 페이지에서 실행돼요. 복사한 비밀번호는 기기의 클립보드에 남을 수 있어요.</p><p>광고는 사용하지 않아요. 방문 통계에 동의하면 Google Analytics 4로 페이지 조회와 이용 시간 등을 측정해요. 페이지 주소와 제목, 브라우저·기기 정보, 쿠키 식별자가 Google에 전송되며 통신 과정에서 IP 주소가 처리돼요. 도구 입력값이나 결과를 통계 이벤트로 보내지 않아요.</p>
+<dialog id="privacy" aria-labelledby="pr"><h2 id="pr">개인정보 처리 안내</h2><p>이 홈페이지는 검색어, 입력한 글, 생성된 비밀번호를 서버에 보내거나 브라우저 저장소에 저장하지 않아요. PDF, 이미지, 텍스트, 계산기, QR코드와 비밀번호는 기기에서 처리해요. 이 도구들은 방문 통계 스크립트가 없는 별도 페이지에서 실행돼요. 복사한 비밀번호는 기기의 클립보드에 남을 수 있어요.</p><p>광고는 사용하지 않아요. 방문 통계에 동의하면 Google Analytics 4로 페이지 조회와 이용 시간 등을 측정해요. 페이지 주소와 제목, 브라우저·기기 정보, 쿠키 식별자가 Google에 전송되며 통신 과정에서 IP 주소가 처리돼요. 도구 입력값이나 결과를 통계 이벤트로 보내지 않아요.</p>
 <p>통계 쿠키는 30일로 설정해요. 선택은 브라우저에 저장되며 직접 변경하거나 지울 때까지 유지돼요. 하단 ‘방문 통계 설정’에서 거절하면 이 주소의 통계 쿠키를 지우고 이후 수집을 중단해요. 이미 전송된 데이터는 삭제되지 않아요. toolnori.com, www.toolnori.com, PhishGuard에서 각각 선택해요. <a href="https://policies.google.com/technologies/partner-sites">Google의 데이터 처리 안내 ↗</a></p><p>사이트 제공과 보안을 위해 Cloudflare가 IP 주소 등 접속 정보를 처리할 수 있어요.</p><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 안내 ↗</a><br><a href="https://phishguard.toolnori.com/privacy.html">PhishGuard 개인정보처리방침 ↗</a></dialog>
 <script src="/tn-analytics.js" data-id="G-WDBPDCNV0Y" data-page="/"></script></body></html>

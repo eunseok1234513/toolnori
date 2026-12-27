@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; img-src 'self' blob: https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; img-src 'self' blob: https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'self'
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
@@ -14,4 +14,18 @@
 /gpa-calculator*
   Cache-Control: no-store, no-transform
 /qr-generator*
+  Cache-Control: no-store, no-transform
+/pdf-merge*
+  Cache-Control: no-store, no-transform
+/pdf-split*
+  Cache-Control: no-store, no-transform
+/pdf-to-image*
+  Cache-Control: no-store, no-transform
+/character-count*
+  Cache-Control: no-store, no-transform
+/remove-duplicate-lines*
+  Cache-Control: no-store, no-transform
+/date-calculator*
+  Cache-Control: no-store, no-transform
+/percent-calculator*
   Cache-Control: no-store, no-transform

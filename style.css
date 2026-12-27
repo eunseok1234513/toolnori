@@ -110,3 +110,6 @@ footer strong{margin-right:auto}
 .filters{flex-wrap:wrap}
 i.t0{background:#ffddc9}i.t1{background:#dcf1fc}i.t2{background:#daefd4}i.t3{background:#ffedb6}i.t4{background:#e7dffe}
 @media(max-width:820px){#tools .row{align-items:start;flex-direction:column;gap:12px}}
+
+i.doc0{background:#ffd9cf}i.doc1,i.basic5{background:#ffdcd2}i.doc2,i.basic6{background:#d4ebff}i.doc3{background:#d8f3e7}
+i.basic4{background:#ffebbc}i.basic7{background:#f5dcf3}

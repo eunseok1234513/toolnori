@@ -1,0 +1,29 @@
+@font-face{font-family:NoriUI;src:url('/nori.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{font-family:NoriUI,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--surface:white;--muted:#65635e;--soft:#f4f3ee;--ink:#242422;--line:#e6e4dd;background:#fafaf7}
+header{background:var(--surface)}
+header .bar{height:74px;justify-content:flex-start;gap:8px}
+header .logo{margin-right:auto;font-weight:900;letter-spacing:-1.4px}
+header .bar>a:not(.logo){font-weight:600;font-size:15px;margin-right:8px}
+.star,.theme,nav button{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:650}
+.star,.theme{width:40px;height:40px;border-radius:50%}
+.theme{border:1px solid var(--line);background:var(--surface)}
+header svg,.star svg{width:20px;stroke-width:1.8}
+.star{color:#93938b}
+.star:hover,.theme:hover{background:var(--soft);color:var(--ink)}
+.star[aria-pressed=true] svg{fill:#ffcb46;stroke:#b96c00}
+:root[data-theme=dark]{color-scheme:dark;--surface:#242526;--ink:#f6f4ef;--soft:#303133;--muted:#c0beb9;--line:#404143;--orange:#ff8056;background:#191a1b}
+[data-theme=dark] :is(p,small,footer,.privacy,#blank,#drop,.card span){color:var(--muted)}
+[data-theme=dark] :is(.generator,.work,.related a,dialog,.scores div,.basic #stats span,.basic output,.basic #unique){background:var(--surface);border-color:var(--line)}
+[data-theme=dark] :is(.preview,#output,#drop,#add,textarea,select,input[type=number],input[type=text],input[type=date],#queue button:hover){background:var(--soft);color:var(--ink);border-color:#626366}
+[data-theme=dark] :is(#drop:hover,#drop.over,#add:hover){border-color:var(--orange);background:#472f24}
+[data-theme=dark] :is(#level,#drop svg,.pdf #status.error){color:var(--orange)}
+[data-theme=dark] :is(i,#blank i){color:#22221f}
+[data-theme=dark] .action,[data-theme=dark] .scores div:first-child{background:#f3eee7;color:#201f1d}
+[data-theme=dark] :is(.action:hover,#save,#copy){background:#b63814;color:white}
+@media(max-width:720px){
+ header .bar{height:64px;gap:2px}
+ header .bar>a:not(.logo){font-size:13px;margin-right:3px}
+ header .logo{font-size:21px}
+ .theme,header .star{width:36px;height:36px}
+}
+@media(max-width:365px){header .logo{font-size:18px}header .bar{width:95%}}

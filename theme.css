@@ -1,4 +1,4 @@
-@font-face{font-family:NoriUI;src:url('/nori.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:NoriUI;src:url('/nori15.woff2') format('woff2');font-weight:100 900;font-display:swap}
 :root{font-family:NoriUI,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--surface:white;--muted:#65635e;--soft:#f4f3ee;--ink:#242422;--line:#e6e4dd;background:#fafaf7}
 header{background:var(--surface)}
 header .bar{height:74px;justify-content:flex-start;gap:8px}

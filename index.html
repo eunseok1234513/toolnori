@@ -6,12 +6,12 @@
 <meta name="description" content="PDF 합치기·분할, 이미지 압축·변환, QR코드 생성, 학점 계산, 피싱 링크 분석 등 15가지 도구를 회원가입 없이 사용하세요.">
 <link rel="canonical" href="https://toolnori.com/">
 <meta property="og:title" content="ToolNori · 툴노리"><meta property="og:description" content="이미지 압축부터 학점 계산까지, 가입 없이 쓰는 웹 도구 15가지."><meta property="og:url" content="https://toolnori.com/">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=130"><script defer src="main.js?v=140"></script>
-<link rel="stylesheet" href="/theme.css"><script src="/appearance.js"></script><link rel="stylesheet" href="/home.css"></head><body>
-<header><div class="wrap bar"><a class="logo" href="./"><img src="mark.svg" width="37" height="37" alt="">ToolNori</a><nav><button id="saved" aria-pressed="false">즐겨찾기</button><button id="recent" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v5h5M3 10a9 9 0 1 1 2 8M12 7v5l3 2"/></svg>최근 사용</button></nav></div></header>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=130"><script defer src="main.js?v=150"></script>
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/home.css"><link rel="stylesheet" href="/reading.css"></head><body>
+<header><div class="wrap bar"><a class="logo" href="./"><img src="mark.svg" width="37" height="37" alt="">ToolNori</a><nav><a href="/guides">가이드</a><button id="saved" aria-pressed="false">즐겨찾기</button><button id="recent" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v5h5M3 10a9 9 0 1 1 2 8M12 7v5l3 2"/></svg>최근 사용</button></nav></div></header>
 <aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
 <p>Google Analytics 쿠키로 방문 통계를 수집해도 될까요?</p>
-<button type="button" data-open="privacy">개인정보 안내</button>
+<a href="/privacy">개인정보 안내</a>
 <button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
 </div></aside>
 <main class="wrap">
@@ -37,17 +37,11 @@
 <article><a class="card" data-tag="PDF JPG PNG 사진 변환 저장 추출" href="/pdf-to-image"><i class="tile doc2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h24v22H4zM4 23l8-9 5 5 4-5 7 8M21 10h1"/></svg></i><strong>PDF 이미지 변환</strong><span>PDF 페이지를 JPG 또는 PNG로 저장해요. 여러 장은 ZIP으로 묶어요.</span><b>이미지로 변환하기　→</b></a></article>
 <article><a class="card" data-tag="PDF JPG PNG WebP 사진 이미지 묶기 합치기" href="/image-to-pdf"><i class="tile doc3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h13l6 6v20H7zM19 4v7h7M10 23l5-6 3 3 3-3 3 4"/></svg></i><strong>이미지 PDF 변환</strong><span>사진을 원하는 순서로 정렬하고 한 장씩 PDF 페이지로 만들어요.</span><b>PDF 만들기　→</b></a></article>
 </div><div hidden id="empty" role="status"><span id="notice">일치하는 도구가 없어요.</span> <button id="reset">전체 보기</button></div></section>
-<section id="guide"><div class="row"><h2>보안 가이드</h2><a href="https://phishguard.toolnori.com/guide.html">전체 보기 ↗</a></div>
+<section class="featured"><div class="row"><h2>활용 가이드</h2><a href="/guides">전체 10편 보기 →</a></div><div class="stories"><a class="story" href="/guide-photo-size"><span>이미지　01</span><strong>사진을 500KB 이하로 제출하는 법</strong><p>지원서에 ‘가로 600px, JPG, 최대 500KB’라고 쓰여 있다면 세 조건을 각각 확인해야 해요. 가로 길이를 맞춰도 파일 용량은 사진마다 달라요.</p></a><a class="story" href="/guide-pdf-order"><span>PDF　04</span><strong>표지와 부록을 원하는 순서로 묶는 법</strong><p>표지가 첫 장이고 목차가 둘째 장인 보고서에서 본문 1~3쪽과 마지막 부록만 제출해 볼게요. 화면에 인쇄된 쪽수와 파일 안의 위치가 다를 수 있어요.</p></a><a class="story" href="/guide-grade-average"><span>계산　05</span><strong>학점 계산에서 3학점 과목이 더 중요한 이유</strong><p>4.5 만점에서 3학점 전공 A+와 2학점 교양 B0를 받았다면 평점은 3.90이에요. 두 등급의 점수를 단순히 평균한 3.75와 달라요.</p></a></div></section><section id="guide"><div class="row"><h2>보안 가이드</h2><a href="https://phishguard.toolnori.com/guide.html">전체 보기 ↗</a></div>
 <a href="https://phishguard.toolnori.com/domain.html"><em>01</em>주소에서 진짜 도메인 찾기<span>↗</span></a>
 <a href="https://phishguard.toolnori.com/https.html"><em>02</em>HTTPS인데 왜 조심해야 할까?<span>↗</span></a>
 <a href="https://phishguard.toolnori.com/token.html"><em>03</em>공유하면 위험한 링크 구별하기<span>↗</span></a></section>
 </main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><button data-open="info">툴노리 소개</button><a href="#guide">보안 가이드</a><button id="tn-options" hidden>방문 통계 설정</button><button data-open="privacy">개인정보 처리 안내</button></div></footer>
-
-
-
-
-<dialog id="info" aria-labelledby="it"><h2 id="it">툴노리 소개</h2><p>ToolNori는 링크를 열기 전, 새 계정을 만들 때, 글을 제출하기 전에 필요한 도구를 모은 곳이에요.</p><p>링크 분석 외의 도구는 이 브라우저에서 처리해요. PhishGuard는 별도 사이트에서 열리며, 동의한 경우에만 외부 위협 목록을 조회해요. 점수가 낮아도 링크의 안전을 보장할 수 없어요.</p></dialog>
-<dialog id="privacy" aria-labelledby="pr"><h2 id="pr">개인정보 처리 안내</h2><p>이 홈페이지는 검색어, 입력한 글, 생성된 비밀번호를 서버에 보내거나 브라우저 저장소에 저장하지 않아요. PDF, 이미지, 텍스트, 계산기, QR코드와 비밀번호는 기기에서 처리해요. 이 도구들은 방문 통계 스크립트가 없는 별도 페이지에서 실행돼요. 복사한 비밀번호는 기기의 클립보드에 남을 수 있어요.</p><p>광고는 사용하지 않아요. 방문 통계에 동의하면 Google Analytics 4로 페이지 조회와 이용 시간 등을 측정해요. 페이지 주소와 제목, 브라우저·기기 정보, 쿠키 식별자가 Google에 전송되며 통신 과정에서 IP 주소가 처리돼요. 도구 입력값이나 결과를 통계 이벤트로 보내지 않아요.</p>
-<p>즐겨찾기와 화면 모드, 최근에 연 도구 최대 6개의 식별자는 이 브라우저에만 저장해요. 최근 사용 메뉴에서 기록을 지울 수 있어요.</p><p>통계 쿠키는 30일로 설정해요. 선택은 브라우저에 저장되며 직접 변경하거나 지울 때까지 유지돼요. 하단 ‘방문 통계 설정’에서 거절하면 이 주소의 통계 쿠키를 지우고 이후 수집을 중단해요. 이미 전송된 데이터는 삭제되지 않아요. toolnori.com, www.toolnori.com, PhishGuard에서 각각 선택해요. <a href="https://policies.google.com/technologies/partner-sites">Google의 데이터 처리 안내 ↗</a></p><p>사이트 제공과 보안을 위해 Cloudflare가 IP 주소 등 접속 정보를 처리할 수 있어요.</p><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 안내 ↗</a><br><a href="https://phishguard.toolnori.com/privacy.html">PhishGuard 개인정보처리방침 ↗</a></dialog>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer>
 <script src="/tn-analytics.js" data-id="G-WDBPDCNV0Y" data-page="/"></script></body></html>
+

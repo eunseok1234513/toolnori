@@ -48,10 +48,5 @@ $('erase').onclick=ToolNori.clear;
 window.addEventListener('nori:update',render);
 render();
 document.addEventListener('keydown',e=>{
- if(e.key==='/'&&!document.querySelector('dialog[open]')&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}
+ if(e.key==='/'&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}
 });
-for(const d of document.querySelectorAll('dialog')){
- const x=document.createElement('button');x.className='close';x.textContent='×';x.setAttribute('aria-label','닫기');x.onclick=()=>d.close();d.append(x);
-}
-for(const b of document.querySelectorAll('[data-open]'))b.onclick=()=>$(b.dataset.open).showModal();
-window.addEventListener('pagehide',()=>document.querySelector('dialog[open]')?.close());

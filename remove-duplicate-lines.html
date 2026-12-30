@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>중복 줄 정리 | ToolNori 툴노리</title>
 <meta name="description" content="한 줄에 한 항목씩 붙여 넣으면 처음 나온 순서대로 중복을 제거해요. 브라우저에서 무료로 사용할 수 있어요.">
@@ -9,13 +9,19 @@
 <meta property="og:title" content="중복 줄 정리 · ToolNori"><meta property="og:description" content="한 줄에 한 항목씩 붙여 넣으면 처음 나온 순서대로 중복을 제거해요."><meta property="og:url" content="https://toolnori.com/remove-duplicate-lines">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
 <script defer src="/tools/basic.js"></script>
-<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"></head><body data-page="remove-duplicate-lines" data-tool="lines">
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/metrics.css"></head><body data-page="remove-duplicate-lines" data-tool="lines">
 <header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 홈과 도구의 조회수·유입처·이용 시간을 측정해도 될까요?</p>
+<a href="/privacy">개인정보 안내</a>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
+
 <main class="wrap"><div class="intro"><i class="tile basic5"><svg viewBox="0 0 32 32"><path d="M4 7h23M4 15h12M4 23h10M19 22l3 3 7-9"/></svg></i><h1>중복 줄 정리</h1></div><p>한 줄에 한 항목씩 붙여 넣으면 처음 나온 순서대로 중복을 제거해요.</p>
 <noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
 <div class="work basic"><form autocomplete="off"><textarea autocomplete="off" spellcheck="false" id="raw" rows="8" aria-label="원본 목록" placeholder="한 줄에 한 항목씩 붙여 넣으세요."></textarea><label><input type="checkbox" checked id="trim"> 앞뒤 공백 제거</label><button type="button" class="action" id="wipe">지우기</button></form><section class="preview" aria-label="결과"><textarea autocomplete="off" spellcheck="false" id="unique" rows="8" readonly aria-label="정리된 목록" placeholder="정리된 목록이 여기에 표시돼요."></textarea><button type="button" class="action" id="copyLines">결과 복사</button><p role="status" id="summary"></p></section></div>
 <p class="privacy">입력값은 이 브라우저에서만 처리해요. 복사한 결과는 클립보드에 남을 수 있어요.</p>
 <section class="help"><h2>사용 방법</h2><p class="steps">한 줄에 한 항목을 넣고 앞뒤 공백 처리 옵션을 정하세요. 제거된 줄 수를 확인하고 결과를 복사하세요.</p><p>사과, 배, 사과를 각각 다른 줄에 입력하면 사과와 배 두 줄만 남아요. 결과 복사로 다른 문서에 붙여 넣으세요.</p><h2>자주 묻는 질문</h2><details open><summary>띄어쓰기와 영문 대소문자는 어떻게 처리하나요?</summary><p>빈 줄은 빼고 대소문자는 구분해요. 앞뒤 공백 제거를 끄면 줄 양 끝의 공백까지 같아야 중복으로 봐요.</p></details><details><summary>정렬하거나 빈 줄을 그대로 남길 수 있나요?</summary><p>처음 나타난 순서대로 한 번씩 남기고 공백뿐인 줄은 빼요. 문단 사이의 빈 줄이 필요하면 원본을 따로 두세요.</p></details><a class="tip" href="/guide-text-length">활용 가이드　자기소개서 글자 수와 바이트가 다른 이유 →</a></section>
 <section class="related"><h2>다른 도구</h2><a href="/character-count">글자 수 세기 ↗</a><a href="/date-calculator">날짜 계산기 ↗</a><a href="/percent-calculator">퍼센트 계산기 ↗</a></section></main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a></div></footer></body></html>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer><script src="/tn-analytics.js?v=160"></script></body></html>
 

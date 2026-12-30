@@ -1,0 +1,6 @@
+#tn-metrics{background:var(--soft);border-color:var(--line)}
+#tn-metrics .wrap{padding:9px 0}
+#tn-metrics p,#tn-metrics button{color:var(--ink);font-size:14px}
+#tn-metrics button{border-color:var(--line);padding:6px 14px;border-radius:9px;background:var(--surface)}
+#tn-metrics button:hover{text-decoration:underline}
+#tn-metrics a{font-size:14px}

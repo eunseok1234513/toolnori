@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PDF 합치기 | ToolNori 툴노리</title>
 <meta name="description" content="여러 PDF의 순서를 바꾸고 하나의 파일로 합쳐요. 브라우저에서 무료로 사용할 수 있어요.">
@@ -9,8 +9,14 @@
 <meta property="og:title" content="PDF 합치기 · ToolNori"><meta property="og:description" content="여러 PDF의 순서를 바꾸고 하나의 파일로 합쳐요."><meta property="og:url" content="https://toolnori.com/pdf-merge">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
 <script type="module" src="/tools/pdf.js"></script>
-<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"></head><body data-page="pdf-merge" data-tool="pdf-merge">
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/metrics.css"></head><body data-page="pdf-merge" data-tool="pdf-merge">
 <header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 홈과 도구의 조회수·유입처·이용 시간을 측정해도 될까요?</p>
+<a href="/privacy">개인정보 안내</a>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
+
 <main class="wrap"><div class="intro"><i class="tile doc0"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4h8v9H5zM19 4h8v9h-8zM9 16v3h14v-3M16 19v9m-4-4 4 4 4-4"/></svg></i><h1>PDF 합치기</h1></div><p>여러 PDF의 순서를 바꾸고 하나의 파일로 합쳐요.</p>
 <noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
 <div class="work pdf"><form autocomplete="off"><fieldset id="inputs"><button type="button" id="drop"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21v6h22v-6M16 21V4m-7 7 7-7 7 7"/></svg><b>PDF 선택</b>또는 여기에 끌어 놓으세요</button>
@@ -20,5 +26,5 @@
 <p class="privacy">파일은 서버로 전송하지 않아요. 암호가 걸린 PDF는 지원하지 않아요. 중요한 문서는 원본을 보관하세요.</p>
 <section class="help"><h2>사용 방법</h2><p class="steps">PDF 두 개 이상을 선택하고 목록 위쪽에 표지를 놓으세요. 합친 후 파일이 바뀌는 지점에서 빠진 장이 없는지 확인하세요.</p><p>보고서와 부록을 선택하고 화살표로 제출 순서를 맞추세요. 합치기를 누르면 위에서 아래 순서로 한 PDF에 담겨요.</p><h2>자주 묻는 질문</h2><details open><summary>원본의 글자와 링크가 유지되나요?</summary><p>페이지를 이미지로 바꾸지 않고 복사해요. 책갈피, 전자서명, 링크와 입력 양식은 원본처럼 작동하지 않을 수 있으니 제출 전에 결과를 확인하세요.</p></details><details><summary>한 번에 몇 개까지 합칠 수 있나요?</summary><p>최대 20개, 합계 50MB와 500쪽 이내예요. 필요한 부분만 추출한 뒤 합치면 분량을 줄일 수 있어요.</p></details><a class="tip" href="/guide-pdf-order">활용 가이드　표지와 부록을 원하는 순서로 묶는 법 →</a></section>
 <section class="related"><h2>다른 도구</h2><a href="/pdf-split">PDF 분할 ↗</a><a href="/pdf-to-image">PDF 이미지 변환 ↗</a><a href="/image-to-pdf">이미지 PDF 변환 ↗</a></section></main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a></div></footer></body></html>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer><script src="/tn-analytics.js?v=160"></script></body></html>
 

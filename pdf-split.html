@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PDF 분할 | ToolNori 툴노리</title>
 <meta name="description" content="필요한 쪽만 추출하거나 페이지별 PDF를 ZIP으로 받아요. 브라우저에서 무료로 사용할 수 있어요.">
@@ -9,8 +9,14 @@
 <meta property="og:title" content="PDF 분할 · ToolNori"><meta property="og:description" content="필요한 쪽만 추출하거나 페이지별 PDF를 ZIP으로 받아요."><meta property="og:url" content="https://toolnori.com/pdf-split">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
 <script type="module" src="/tools/pdf.js"></script>
-<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"></head><body data-page="pdf-split" data-tool="pdf-split">
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/metrics.css"></head><body data-page="pdf-split" data-tool="pdf-split">
 <header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 홈과 도구의 조회수·유입처·이용 시간을 측정해도 될까요?</p>
+<a href="/privacy">개인정보 안내</a>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
+
 <main class="wrap"><div class="intro"><i class="tile doc1"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h20v26H6zM3 16h5m4 0h3m4 0h3m4 0h3M11 9h10M11 23h10"/></svg></i><h1>PDF 분할</h1></div><p>필요한 쪽만 추출하거나 페이지별 PDF를 ZIP으로 받아요.</p>
 <noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
 <div class="work pdf"><form autocomplete="off"><fieldset id="inputs"><button type="button" id="drop"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21v6h22v-6M16 21V4m-7 7 7-7 7 7"/></svg><b>PDF 선택</b>또는 여기에 끌어 놓으세요</button>
@@ -20,5 +26,5 @@
 <p class="privacy">파일은 서버로 전송하지 않아요. 암호가 걸린 PDF는 지원하지 않아요. 중요한 문서는 원본을 보관하세요.</p>
 <section class="help"><h2>사용 방법</h2><p class="steps">쉼표로 쪽을 구분하고 연속 범위는 하이픈으로 연결하세요. 한 파일로 받을지 페이지별 ZIP으로 받을지 선택하세요.</p><p>강의 자료에서 2~4쪽과 7쪽만 남기려면 2-4, 7을 입력하세요. 한 파일로 받거나 네 개의 PDF를 ZIP으로 받을 수 있어요.</p><h2>자주 묻는 질문</h2><details open><summary>페이지 번호는 무엇을 기준으로 하나요?</summary><p>표지를 포함한 첫 페이지가 1쪽이에요. 문서에 인쇄된 쪽수와 다를 수 있어요. 입력 순서를 유지하며 중복된 쪽은 처음 한 번만 담아요.</p></details><details><summary>같은 번호를 두 번 쓰면 어떻게 되나요?</summary><p>1-3, 3-5는 3쪽을 한 번만 담아 총 5쪽이 돼요. 한 번에 서로 다른 100쪽까지 추출할 수 있어요.</p></details><a class="tip" href="/guide-pdf-size">활용 가이드　사진으로 만든 PDF가 너무 클 때 →</a></section>
 <section class="related"><h2>다른 도구</h2><a href="/pdf-merge">PDF 합치기 ↗</a><a href="/pdf-to-image">PDF 이미지 변환 ↗</a><a href="/image-to-pdf">이미지 PDF 변환 ↗</a></section></main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a></div></footer></body></html>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer><script src="/tn-analytics.js?v=160"></script></body></html>
 

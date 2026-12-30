@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>이미지 PDF 변환 | ToolNori 툴노리</title>
 <meta name="description" content="사진을 원하는 순서로 정렬하고 한 장씩 PDF 페이지로 만들어요. 브라우저에서 무료로 사용할 수 있어요.">
@@ -9,8 +9,14 @@
 <meta property="og:title" content="이미지 PDF 변환 · ToolNori"><meta property="og:description" content="사진을 원하는 순서로 정렬하고 한 장씩 PDF 페이지로 만들어요."><meta property="og:url" content="https://toolnori.com/image-to-pdf">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
 <script type="module" src="/tools/pdf.js"></script>
-<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"></head><body data-page="image-to-pdf" data-tool="image-to-pdf">
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/metrics.css"></head><body data-page="image-to-pdf" data-tool="image-to-pdf">
 <header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 홈과 도구의 조회수·유입처·이용 시간을 측정해도 될까요?</p>
+<a href="/privacy">개인정보 안내</a>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
+
 <main class="wrap"><div class="intro"><i class="tile doc3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h13l6 6v20H7zM19 4v7h7M10 23l5-6 3 3 3-3 3 4"/></svg></i><h1>이미지 PDF 변환</h1></div><p>사진을 원하는 순서로 정렬하고 한 장씩 PDF 페이지로 만들어요.</p>
 <noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
 <div class="work pdf"><form autocomplete="off"><fieldset id="inputs"><button type="button" id="drop"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21v6h22v-6M16 21V4m-7 7 7-7 7 7"/></svg><b>이미지 선택</b>또는 여기에 끌어 놓으세요</button>
@@ -20,5 +26,5 @@
 <p class="privacy">파일은 서버로 전송하지 않아요. 이미지 한 장당 최대 2,400만 픽셀까지 지원해요.</p>
 <section class="help"><h2>사용 방법</h2><p class="steps">사진을 추가하고 순서를 정하세요. 인쇄용은 A4 맞춤을, 사진 모양 그대로 보려면 사진 비율에 맞춤을 고르세요.</p><p>노트 사진을 순서대로 선택한 뒤 A4 맞춤을 선택하세요. 세로와 가로 사진에 맞게 용지를 회전하고 비율을 유지해 배치해요.</p><h2>자주 묻는 질문</h2><details open><summary>사진이 잘리거나 투명 배경이 사라지나요?</summary><p>사진을 자르지 않고 흰색 배경에 배치해요. 각 사진을 JPG로 다시 저장하므로 투명한 영역은 흰색으로 바뀌고 화질이 조금 달라질 수 있어요.</p></details><details><summary>PNG 원본을 PDF에서 그대로 꺼낼 수 있나요?</summary><p>도구가 각 장을 JPG로 다시 저장해 PDF에 넣어요. 원본 형식과 투명도가 필요하면 사진도 따로 보관하세요.</p></details><a class="tip" href="/guide-pdf-size">활용 가이드　사진으로 만든 PDF가 너무 클 때 →</a></section>
 <section class="related"><h2>다른 도구</h2><a href="/pdf-merge">PDF 합치기 ↗</a><a href="/pdf-split">PDF 분할 ↗</a><a href="/pdf-to-image">PDF 이미지 변환 ↗</a></section></main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a></div></footer></body></html>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer><script src="/tn-analytics.js?v=160"></script></body></html>
 

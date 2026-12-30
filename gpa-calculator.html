@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; font-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>학점 계산기 | ToolNori 툴노리</title>
 <meta name="description" content="과목별 학점과 등급을 입력하면 전체 평점과 전공 평점을 바로 계산해요. 파일과 입력값을 서버로 전송하지 않아요.">
@@ -9,8 +9,14 @@
 <meta property="og:title" content="학점 계산기 · ToolNori"><meta property="og:description" content="과목별 학점과 등급을 입력하면 전체 평점과 전공 평점을 바로 계산해요."><meta property="og:url" content="https://toolnori.com/gpa-calculator">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=120"><link rel="stylesheet" href="/tools/tool.css">
 <script defer src="/tools/gpa.js"></script>
-<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"></head><body data-page="gpa-calculator" data-tool="gpa-calculator">
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/metrics.css"></head><body data-page="gpa-calculator" data-tool="gpa-calculator">
 <header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 홈과 도구의 조회수·유입처·이용 시간을 측정해도 될까요?</p>
+<a href="/privacy">개인정보 안내</a>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
+
 <main class="wrap"><div class="intro"><i class="tile t4"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7zM7 15v8q9 7 18 0v-8M30 12v10"/></svg></i><h1>학점 계산기</h1></div><p>과목별 학점과 등급을 입력하면 전체 평점과 전공 평점을 바로 계산해요.</p>
 <noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
 <div class="work gpa"><form autocomplete="off"><div class="row"><label>평점 기준 <select id="scale"><option>4.5</option><option>4.3</option></select></label><button type="reset">초기화</button></div>
@@ -18,5 +24,5 @@
 <p class="privacy">입력값은 이 브라우저에서만 처리해요. </p>
 <section class="help"><h2>사용 방법</h2><p class="steps">만점 기준을 먼저 고르고 과목마다 학점과 등급을 선택하세요. 전공 체크를 바꾸면 전공 평점만 달라져요.</p><p>4.5 만점에서 3학점 A+와 2학점 B0를 받았다면 (3 × 4.5 + 2 × 3.0) ÷ 5 = 3.90이에요. 전공 과목은 전공에 체크하세요.</p><h2>자주 묻는 질문</h2><details open><summary>F와 P는 어떻게 반영되나요?</summary><p>F는 평점 0점으로 계산 학점에 포함하고 P와 NP는 제외해요. 취득 학점에는 P를 포함하고 F와 NP는 제외해요. 학교별 재수강·반올림 규정에 따라 실제 성적과 다를 수 있어요.</p></details><details><summary>전공 평점에 숫자가 안 나오는 이유는 뭔가요?</summary><p>전공에 체크한 과목 중 평점에 들어가는 등급이 있어야 해요. 전공이 전부 P나 NP이면 계산할 학점이 없어요.</p></details><a class="tip" href="/guide-grade-average">활용 가이드　학점 계산에서 3학점 과목이 더 중요한 이유 →</a></section>
 <section class="related"><h2>다른 도구</h2><a href="/image-compress">이미지 용량 줄이기 ↗</a><a href="/image-convert">이미지 형식 변환 ↗</a><a href="/image-resize">이미지 크기 조절 ↗</a><a href="/qr-generator">QR코드 생성기 ↗</a></section></main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a></div></footer></body></html>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer><script src="/tn-analytics.js?v=160"></script></body></html>
 

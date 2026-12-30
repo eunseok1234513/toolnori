@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; font-src 'self'; script-src 'self';  style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>날짜 계산기 | ToolNori 툴노리</title>
 <meta name="description" content="시작일과 목표일 사이의 날짜 차이와 디데이를 확인해요. 브라우저에서 무료로 사용할 수 있어요.">
@@ -9,13 +9,19 @@
 <meta property="og:title" content="날짜 계산기 · ToolNori"><meta property="og:description" content="시작일과 목표일 사이의 날짜 차이와 디데이를 확인해요."><meta property="og:url" content="https://toolnori.com/date-calculator">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=130"><link rel="stylesheet" href="/tools/tool.css?v=130">
 <script defer src="/tools/basic.js"></script>
-<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"></head><body data-page="date-calculator" data-tool="dates">
+<link rel="stylesheet" href="/theme.css?v=150"><script src="/appearance.js"></script><link rel="stylesheet" href="/reading.css"><link rel="stylesheet" href="/metrics.css"></head><body data-page="date-calculator" data-tool="dates">
 <header><div class="wrap bar"><a class="logo" href="/"><img src="/mark.svg" alt="" width="37" height="37">ToolNori</a><a href="/#tools">← 도구 모음</a></div></header>
+<aside hidden id="tn-metrics" aria-label="방문 통계 선택"><div class="wrap">
+<p>Google Analytics 쿠키로 홈과 도구의 조회수·유입처·이용 시간을 측정해도 될까요?</p>
+<a href="/privacy">개인정보 안내</a>
+<button type="button" data-no>거절</button><button type="button" data-yes>동의</button>
+</div></aside>
+
 <main class="wrap"><div class="intro"><i class="tile basic6"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="4"/><path d="M10 3v6M22 3v6M4 13h24M11 20h4"/></svg></i><h1>날짜 계산기</h1></div><p>시작일과 목표일 사이의 날짜 차이와 디데이를 확인해요.</p>
 <noscript>이 도구를 사용하려면 자바스크립트를 켜 주세요.</noscript>
 <div class="work basic"><form autocomplete="off"><label>시작일<input type="date" id="start"></label><label>목표일<input type="date" id="end"></label><button type="button" class="action" id="today">시작일을 오늘로</button></form><section class="preview" aria-label="결과"><output id="days"></output></section></div>
 <p class="privacy">입력값은 이 브라우저에서만 처리해요. 시작일은 제외해요.</p>
 <section class="help"><h2>사용 방법</h2><p class="steps">시작일을 고르고 목표일을 선택하세요. 오늘을 기준으로 다시 보려면 오늘 버튼을 누르세요.</p><p>시작일이 3월 1일이고 목표일이 같은 해 3월 8일이면 D−7이에요. 시작일을 오늘로 바꾸면 남은 날짜를 다시 계산해요.</p><h2>자주 묻는 질문</h2><details open><summary>시작일을 포함하나요?</summary><p>시작일을 제외한 날짜 차이예요. 같은 날은 D-Day, 목표일이 지난 경우에는 D+로 표시해요. 주말과 공휴일도 포함해요.</p></details><details><summary>D+가 표시되는 이유는 뭔가요?</summary><p>목표일이 시작일보다 앞서면 이미 지난 일수를 표시해요. 시작일이 5일이고 같은 달 3일을 목표로 두면 D+2예요.</p></details><a class="tip" href="/guide-date-count">활용 가이드　여행은 3박 4일인데 날짜 차이는 왜 3일일까? →</a></section>
 <section class="related"><h2>다른 도구</h2><a href="/character-count">글자 수 세기 ↗</a><a href="/remove-duplicate-lines">중복 줄 정리 ↗</a><a href="/percent-calculator">퍼센트 계산기 ↗</a></section></main>
-<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a></div></footer></body></html>
+<footer><div class="wrap bar"><strong>© ToolNori</strong><a href="/about">툴노리 소개</a><a href="/guides">활용 가이드</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a><a href="/#tools">도구 모음</a><button id="tn-options" hidden>방문 통계 설정</button></div></footer><script src="/tn-analytics.js?v=160"></script></body></html>
 
